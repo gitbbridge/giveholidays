@@ -6,3 +6,7 @@ html{line-height:1.5}.hero-brand{display:block;height:auto;margin:0 0 -12px -24p
 
 .test-mode{padding:10px;text-align:center;background:#fff0ba;color:#523b00;font-size:13px;font-weight:700}.mobile-toggle{min-width:44px;min-height:44px}
 
+
+.w-full.h-full.destination-photo{object-fit:cover}
+.hero-photo .destination-photo{object-position:65% center}
+.partner-photo .destination-photo{object-position:center 55%}
