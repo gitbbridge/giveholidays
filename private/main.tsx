@@ -1414,7 +1414,7 @@ function AdminPortal() {
     setMessage("");
     try {
       await action(path, body);
-      setMessage("Change saved.");
+      setMessage(path === "/api/admin/invitations" ? "Private invite sent" : "Change saved.");
       await load();
     } catch (failure) {
       setError((failure as Error).message);

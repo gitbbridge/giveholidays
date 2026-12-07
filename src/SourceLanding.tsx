@@ -24,8 +24,8 @@ function Header() {
 }
 function Hero() {
   return <section className="shell hero"><div className="hero-copy">
-    <span className="eyebrow pill"><Leaf size={12} /> Travel with purpose</span>
     <Brand className="hero-brand" />
+    <span className="eyebrow pill"><Leaf size={12} /> Travel with purpose</span>
     <h1>Exceptional Travel Experiences.<br /><span>Greater Fundraising Impact.</span></h1>
     <p>Give Holidays specializes in curated travel and experience packages for nonprofit fundraising auctions. We bring together quality accommodations, memorable experiences, and professional travel coordination to help organizations inspire generosity and create lasting impact.</p>
     <div className="button-row"><Link to="/" hash="contact" className="button primary">Partner With Us <ArrowRight size={16} /></Link><Link to="/" hash="how-it-works" className="button secondary">Discover How It Works</Link></div>
