@@ -11,3 +11,7 @@ Staging runs this SHA using isolated existing staging configuration. Browser ver
 Important content dependency: supplied vendor introduction promises download of current vendor agreement. No standalone approved vendor-agreement download currently exists; existing portal supports uploads, guided proposals, and generated proposal PDFs. Owner informed; approved source document and private download implementation still needed to fulfill that promise. Legal execution gate remains unchanged.
 
 Production currently reports1b4540fc1d3dbf310a17bcecad818d82b28fc465. Await exact-release approval before switching to this prepared SHA. No migrations, DNS or Nginx changes needed. Retain current production artifact/pointer for rollback.
+
+## Published — 2026-12-08
+
+Owner approved the proposed release with “push.” Published43c7e5f99cbba552cb98bd00dd05ef71a2ced688 after confirming staging readiness and artifact SHA256. Installed locked runtime dependencies and atomically switched /srv/giveholidays/current, retaining previous pointer in root-only pre-interface-release.txt. Production restart/readiness passed. External HTTPS readiness reports exact SHA; served JavaScript contains new vendor heading, hero logo and OTP autofill attributes; anonymous admin API remains401. No database migration, DNS, TLS or Nginx change. Previous artifact retained for rollback. Standalone approved vendor-agreement download remains pending as disclosed. Untracked Itineraries/ preserved.
