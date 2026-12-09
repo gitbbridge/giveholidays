@@ -8,5 +8,5 @@ html{line-height:1.5}.hero-brand{display:block;height:auto;margin:0 0 -12px -24p
 
 
 .w-full.h-full.destination-photo{object-fit:cover}
-.hero-photo .destination-photo{object-position:65% center}
-.partner-photo .destination-photo{object-position:center 55%}
+.hero-photo .destination-photo{object-position:center}
+.partner-photo .destination-photo{object-position:center}
