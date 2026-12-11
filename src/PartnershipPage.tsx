@@ -23,7 +23,7 @@ export default function PartnershipPage() {
           {sectionIndex === 0 && <span className="eyebrow">Hospitality &amp; Travel Partnerships</span>}
           {blocks.map((block, index) => {
             if (block.kind === 'list') return <ul key={index}>{block.items.map(item => <li key={item}><InlineCopy text={item} /></li>)}</ul>;
-            if (block.kind === 'cta') return <a key={index} className={`button ${block.text === 'Discover How It Works' ? 'partnership-secondary' : 'primary'}`} href={block.text === 'Discover How It Works' ? '#how-it-works' : '#supplier-inquiry'}>{block.text}</a>;
+            if (block.kind === 'cta') return <a key={index} className={`button ${block.text === 'Discover How It Works' ? 'partnership-secondary' : 'primary'}`} href={block.text === 'Complete Supplier Rate Agreement' ? 'https://partner.giveholidays.com/give-holidays-supplier-agreement-form' : block.text === 'Discover How It Works' ? '#how-it-works' : '#supplier-inquiry'}>{block.text}</a>;
             if (block.kind === 'h1') return <h1 key={index}>{block.text}</h1>;
             if (block.kind === 'h2') return <h2 key={index}>{block.text}</h2>;
             if (block.kind === 'h3') return <h3 key={index}>{block.text}</h3>;
