@@ -35,3 +35,9 @@ Implementation commit: 071899aeb60f8498ee1abde3fa000e057bd4657d. Complete Suppli
 
 Implementation commit: 10cf678c5b6839a2ad95c256c36f2be0ebdca99a. Replaced the three portal-invitation paragraphs above the public inquiry form with a short invitation to provide details for a contracting-team follow-up, or use Complete Supplier Rate Agreement above to submit proposed terms. Rendered copy verified in local browser; git diff --check passed. Copy-only change; no automated tests added or repeated. Supersedes the previous introduction text. Production publication remains pending.
 
+
+
+## Supplier partner button — 2026-12-10
+
+Implementation commit: 1a5604c1ff94feda3003dd3b2fb072dbfe39b1a5. Become a Supplier Partner now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form, matching Complete Supplier Rate Agreement. Verified the rendered browser href and git diff --check. This supersedes the previous inquiry-anchor destination for the hero supplier CTA. Production deployment remains pending.
+
