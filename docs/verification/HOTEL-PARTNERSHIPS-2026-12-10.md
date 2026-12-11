@@ -29,3 +29,9 @@ No real inquiry was submitted from the browser, no production data was touched a
 
 Implementation commit: 071899aeb60f8498ee1abde3fa000e057bd4657d. Complete Supplier Rate Agreement now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form. Verified the rendered browser link, TypeScript check and whitespace check. This supersedes the earlier inquiry-anchor destination for this button only. Production deployment remains pending exact-release approval.
 
+
+
+## Supplier inquiry wording — 2026-12-10
+
+Implementation commit: 10cf678c5b6839a2ad95c256c36f2be0ebdca99a. Replaced the three portal-invitation paragraphs above the public inquiry form with a short invitation to provide details for a contracting-team follow-up, or use Complete Supplier Rate Agreement above to submit proposed terms. Rendered copy verified in local browser; git diff --check passed. Copy-only change; no automated tests added or repeated. Supersedes the previous introduction text. Production publication remains pending.
+
