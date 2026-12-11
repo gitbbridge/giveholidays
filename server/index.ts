@@ -36,7 +36,7 @@ if(privateConfig)app.use('/private-assets',express.static(resolve('build/private
 else app.use(['/cara','/admin','/private-assets'],(_req,res)=>res.status(503).send('Private access is not configured.'));
 if (production) {
   app.use(express.static(resolve('dist'), { index: false }));
-  app.get(['/', '/hotel-partners', '/access','/admin-entry', '/privacy', '/terms', '/privacy-policy', '/terms-and-conditions'], (_req, res) => res.sendFile(resolve('dist/index.html')));
+  app.get(['/', '/hotel-partners', '/hotel-partnerships', '/access','/admin-entry', '/privacy', '/terms', '/privacy-policy', '/terms-and-conditions'], (_req, res) => res.sendFile(resolve('dist/index.html')));
   app.use((_req, res) => res.status(404).send('Not found'));
 }
 const server = app.listen(Number(process.env.PORT || 3001), '127.0.0.1', () => console.log(`Give Holidays API listening on loopback port ${process.env.PORT || 3001}`));
