@@ -1,0 +1,25 @@
+# Hotel partnerships verification — 2026-12-10
+
+Canonical source: C:\Users\inboxblake\development\CAL\Giveholidays.com
+Branch: codex/development
+Implementation commit: ee018b09e28f8dc10055d8841117ea67301a2ff7
+Baseline: f346cd80e8b23d754f3b2ecf8feaa0125ebd8844
+
+## Scope
+
+Expanded the public hotel partnership page using the owner's supplied copy. Added /hotel-partnerships to the client and production server route list; retained /hotel-partners. Updated canonical metadata and sitemap. New page styles are scoped. Existing shared header/footer, homepage, public inquiry component/API, private agreements, authentication and databases were not modified.
+
+Calls to action: Become a Supplier Partner, Contact Our Contracting Team and Complete Supplier Rate Agreement lead to the existing inquiry form. Discover How It Works leads to the six-step process. Existing explanation of contact review/private invitations is retained above the form. No public agreement access is introduced.
+
+## Executed checks
+
+- npm run build: passed public/private Vite builds, frontend/backend TypeScript compilation and private-boundary scan.
+- Targeted ESLint on src/PartnershipPage.tsx, src/partnership-copy.ts and src/App.tsx: passed.
+- git diff --check: passed.
+- node --import tsx --test tests/inquiries.test.ts: all 8 passed, using isolated test storage/transport.
+- Browser at local preview: all supplied sections and FAQs render; inquiry CTA reaches #supplier-inquiry and the existing form is present; no captured console errors.
+- Browser mobile viewport 390x844: heading renders, no horizontal overflow, /hotel-partners alias works and canonical URL is https://giveholidays.com/hotel-partnerships. Restored viewport afterward.
+
+## Limits and release state
+
+No real inquiry was submitted from the browser, no production data was touched and no email was sent. No staging or production deployment occurred. Live service/form receipt requires staging verification before release. Production release requires owner approval of the exact release under AGENTS.md. Existing untracked Itineraries/ was preserved and excluded.

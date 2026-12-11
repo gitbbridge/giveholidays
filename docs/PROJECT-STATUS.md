@@ -70,3 +70,11 @@ Release 9b89d7d34afda4d3d295421d9016163f1a1e6a01 replaces the four landing photo
 LIVE photography update — 2026-12-08: Owner approved release 9b89d7d34afda4d3d295421d9016163f1a1e6a01 with “please push and update.” Verified staging exact SHA and artifact checksum before deployment. Production switched atomically with previous release retained and rollback readiness guard. External HTTPS readiness reports the approved SHA; all four new photo URLs return 200, anonymous admin API returns 401, and live browser confirms updated hero within its rounded frame without TEST MODE. No database migrations or configuration changes. GitHub synchronized; untracked Itineraries/ preserved.
 
 2026-12-08 asset addition: release 462b668a838a90ff7fecc13ed107f9165d976240 adds unchanged owner-supplied gh_logo.png and mya_ellis_headshot.png. Build passed. Files uploaded individually to existing staging public assets for direct preview; production unchanged pending exact-release approval. Untracked Itineraries/ preserved.
+
+## Hotel partnerships expansion — 2026-12-10
+
+Implemented owner-supplied public hospitality partnership copy at /hotel-partnerships; /hotel-partners remains supported. Existing branding, shared navigation/footer and inquiry API are preserved. All four calls to action navigate to the inquiry form or How It Works section; contract submissions continue through the private invitation workflow. Contracting contact is mya@giveholidays.com as supplied.
+
+Implementation commit: ee018b09e28f8dc10055d8841117ea67301a2ff7 on codex/development. Full build/private-boundary check, targeted ESLint, diff whitespace checks and 8 inquiry tests passed. Browser verified desktop/mobile rendering, no horizontal overflow at 390px, existing URL alias, canonical URL, inquiry anchor, form presence and no browser console errors. Verification: docs/verification/HOTEL-PARTNERSHIPS-2026-12-10.md.
+
+Local preview: http://127.0.0.1:5186/hotel-partnerships. Production/staging not deployed for this change; exact-release approval and staging/release verification remain pending. Unrelated untracked Itineraries/ remains untouched.
