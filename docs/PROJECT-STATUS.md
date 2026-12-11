@@ -96,3 +96,9 @@ Implementation commit: 10cf678c5b6839a2ad95c256c36f2be0ebdca99a. Replaced the th
 
 Implementation commit: 1a5604c1ff94feda3003dd3b2fb072dbfe39b1a5. Become a Supplier Partner now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form, matching Complete Supplier Rate Agreement. Verified the rendered browser href and git diff --check. This supersedes the previous inquiry-anchor destination for the hero supplier CTA. Production deployment remains pending.
 
+
+## LIVE hotel partnerships expansion — 2026-12-10
+
+Owner authorized deployment of the pushed release. Production and staging now run 7ed2292dc842f28b26a5ecb4954507b071b79199. The expanded page is live at https://giveholidays.com/hotel-partnerships; /hotel-partners remains working. Both supplier agreement buttons link to https://partner.giveholidays.com/give-holidays-supplier-agreement-form. The shortened inquiry introduction is included.
+
+Full production build/private-boundary scan passed. SHA-addressed artifact checksum verified before staging and production. Staging browser checks passed before production cutover. Production readiness reports the exact release; homepage, both partnership routes, admin entry and privacy route return 200. Anonymous private pages/APIs remain 401. Live browser confirmed content, both agreement URLs, contact-form presence, no test banner and no horizontal overflow. Prior production release 9b89d7d34afda4d3d295421d9016163f1a1e6a01 remains retained for rollback. No database migrations, production data writes, test inquiries, email, DNS or TLS changes were performed. This supersedes pending-deployment statements for this feature. Details: docs/verification/HOTEL-PARTNERSHIPS-2026-12-10.md.

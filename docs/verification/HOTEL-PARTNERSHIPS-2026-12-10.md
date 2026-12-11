@@ -41,3 +41,24 @@ Implementation commit: 10cf678c5b6839a2ad95c256c36f2be0ebdca99a. Replaced the th
 
 Implementation commit: 1a5604c1ff94feda3003dd3b2fb072dbfe39b1a5. Become a Supplier Partner now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form, matching Complete Supplier Rate Agreement. Verified the rendered browser href and git diff --check. This supersedes the previous inquiry-anchor destination for the hero supplier CTA. Production deployment remains pending.
 
+
+## Production deployment verified — 2026-12-10
+
+Owner authorization: user requested push, then explicitly requested deployment of the pushed release.
+Deployed application SHA: 7ed2292dc842f28b26a5ecb4954507b071b79199.
+Official remote codex/development was verified synchronized at this SHA before packaging.
+Artifact SHA-256: 13a6392a08769839fa7d95b6b6ad2d1d4cd2331b79a64e99de68cb08db65dfb0.
+Staging public bundle archive SHA-256: 191dbbc8010db1fc774bc38725e6055f3c881a72c4e7f6f7d894c6be689c2f92.
+
+- Built both frontends/backend and passed private-boundary scan from the canonical checkout.
+- Packaging used the existing packager with its status check scoped to tracked files in an ignored helper: the unrelated untracked Itineraries/ folder was preserved and excluded from all release paths. No application source/deployment checkout was created elsewhere.
+- Uploaded only release artifacts to the existing server. Installed locked production dependencies in new SHA-named release directories, preserving persistent configuration/data/private storage.
+- Isolated staging readiness and both public partnership routes passed. Browser verified exact heading, both agreement destinations, updated inquiry text and no captured console errors.
+- Production current symlink atomically switched after staging passed. Previous target retained in /root/giveholidays-launch-backup/pre-partnership-production-release.txt. Automatic rollback was prepared but not needed.
+- Production HTTPS /api/ready reports exact SHA and ready=true; /, /hotel-partnerships, /hotel-partners, /admin-entry and /privacy-policy return 200. Anonymous /cara, /admin and /api/private/me remain 401. Both application services are active.
+- Live browser confirmed expanded heading, both supplier agreement URLs, existing inquiry form, no TEST MODE banner and no horizontal overflow.
+- No real submissions, external mail, agreement actions, database migrations, production data tests, DNS changes or TLS changes occurred.
+
+Production URL: https://giveholidays.com/hotel-partnerships.
+Previous production release retained: 9b89d7d34afda4d3d295421d9016163f1a1e6a01.
+This deployment supersedes prior pending-release notes above. Post-deployment documentation commits do not change the deployed application SHA.
