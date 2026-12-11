@@ -23,3 +23,9 @@ Calls to action: Become a Supplier Partner, Contact Our Contracting Team and Com
 ## Limits and release state
 
 No real inquiry was submitted from the browser, no production data was touched and no email was sent. No staging or production deployment occurred. Live service/form receipt requires staging verification before release. Production release requires owner approval of the exact release under AGENTS.md. Existing untracked Itineraries/ was preserved and excluded.
+
+
+## Supplier agreement destination — 2026-12-10
+
+Implementation commit: 071899aeb60f8498ee1abde3fa000e057bd4657d. Complete Supplier Rate Agreement now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form. Verified the rendered browser link, TypeScript check and whitespace check. This supersedes the earlier inquiry-anchor destination for this button only. Production deployment remains pending exact-release approval.
+

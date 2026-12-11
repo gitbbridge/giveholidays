@@ -78,3 +78,9 @@ Implemented owner-supplied public hospitality partnership copy at /hotel-partner
 Implementation commit: ee018b09e28f8dc10055d8841117ea67301a2ff7 on codex/development. Full build/private-boundary check, targeted ESLint, diff whitespace checks and 8 inquiry tests passed. Browser verified desktop/mobile rendering, no horizontal overflow at 390px, existing URL alias, canonical URL, inquiry anchor, form presence and no browser console errors. Verification: docs/verification/HOTEL-PARTNERSHIPS-2026-12-10.md.
 
 Local preview: http://127.0.0.1:5186/hotel-partnerships. Production/staging not deployed for this change; exact-release approval and staging/release verification remain pending. Unrelated untracked Itineraries/ remains untouched.
+
+
+## Supplier agreement destination — 2026-12-10
+
+Implementation commit: 071899aeb60f8498ee1abde3fa000e057bd4657d. Complete Supplier Rate Agreement now links to https://partner.giveholidays.com/give-holidays-supplier-agreement-form. Verified the rendered browser link, TypeScript check and whitespace check. This supersedes the earlier inquiry-anchor destination for this button only. Production deployment remains pending exact-release approval.
+
