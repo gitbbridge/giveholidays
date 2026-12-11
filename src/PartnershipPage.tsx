@@ -36,9 +36,7 @@ export default function PartnershipPage() {
       <div className="shell partnership-copy">
         <span className="eyebrow">Supplier Contracting Department</span>
         <h2>Become a Give Holidays Travel Partner</h2>
-        <p>Complete the form below to tell us about your property and provide your business contact details. After reviewing your inquiry, our contracting team will send you a private invitation to our supplier portal.</p>
-        <p>Through the portal, you can download our current vendor agreement, upload a signed agreement, or submit proposed terms using our guided agreement tool.</p>
-        <p>All submissions are subject to review and acceptance by Give Holidays.</p>
+        <p>Fill out the information below and our contracting team will contact you. You can also submit your proposed terms by clicking the “Complete Supplier Rate Agreement” button above.</p>
         <ContactForm partnership />
       </div>
     </section>
